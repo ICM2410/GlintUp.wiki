@@ -20,6 +20,21 @@ Aquí podrás encontrar toda la información relacionada a la aplicación.
 * Colaboración con proveedores de servicios de confianza y cumplimiento de estándares de seguridad reconocidos a nivel internacional, como ISO 27001, para garantizar la integridad y la seguridad de la infraestructura de la aplicación.
 * Incorporación de controles de acceso y permisos granulares para que los usuarios tengan control sobre quién puede ver su perfil, enviarles mensajes o acceder a su información personal.
 
+## Infraestructura y tecnologías
+### Infraestructura en la nube (AWS):
+> Uso de Amazon Web Services (AWS) como proveedor de servicios en la nube para alojar y gestionar la infraestructura de la aplicación.
+
+### Microservicios:
+* Implementación de AWS Amplify para simplificar el desarrollo y la implementación de servicios backend y frontend en la nube.
+* Utilización de Amazon EC2 (Elastic Compute Cloud) para lanzar y gestionar servidores virtuales escalables para ejecutar la lógica de negocio y los servicios backend de la aplicación.
+* Almacenamiento de datos en Amazon S3 (Simple Storage Service) para guardar archivos estáticos, como imágenes de perfil de usuario, y para facilitar el almacenamiento de datos a gran escala.
+
+### Estructura del Proyecto:
+* Desarrollo del backend utilizando Kotlin, un lenguaje de programación moderno y versátil que se ejecuta en la JVM (Java Virtual Machine) y es compatible con el ecosistema de desarrollo de aplicaciones de Android.
+* Desarrollo de la aplicación móvil utilizando Flutter, un SDK de código abierto creado por Google para construir aplicaciones nativas de alta calidad y rendimiento para múltiples plataformas, incluyendo iOS y Android.
+* Uso de MongoDB, una base de datos NoSQL flexible y escalable, para almacenar y gestionar datos estructurados y no estructurados relacionados con perfiles de usuario, mensajes y otras funcionalidades de la aplicación.
+* Implementación del Backend con Elysia.js, un marco de trabajo TypeScript de código abierto que permite crear Seridores con un tiempo de respuesta imprescindible a relación de frameworks y tecnologías tradicionales, alcanzando un grado de rapidez y versatilidad 21X mayor que express gracias a su integración con BUN
+
 ## Te esperamos!
 ¡Únete hoy mismo a nuestra aplicación de citas y amplía tus oportunidades de encontrar conexiones significativas! Descarga la aplicación ahora para comenzar a conocer personas que comparten tus intereses y valores, todo desde la comodidad de tu teléfono. ¡No pierdas más tiempo, el amor te espera!
 
