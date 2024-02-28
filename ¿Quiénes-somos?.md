@@ -17,5 +17,14 @@
 > Hola! tengo 20 años, me gusta el deporte y montar a caballo. Me apasiona viajar y programar.
 
 ***
+> ## Luis Alejandro Vera
+> ![me](https://github.com/ICM2410/GlintUp/assets/98617444/5739506c-0406-47fb-a935-a54cdca86cbe)
+> Hola! Tengo 21 años, soy estudiante de ingeniería de sistemas de la javeriana, soy bastante competitivo a la par que terco, me apasiona lo que hago, lo que me hace buscar nuevas cosas, mejorar y asimismo exigirme. Hago calistenia desde hace ya 7 años, y me fascina llevar la contraria
 
+
+
+***
+> ## Jose Manuel Rodriguez
+> ![jose](https://github.com/ICM2410/GlintUp/assets/98617444/013f8719-fa6c-4eb5-92ae-e43c5b1d7012)
+> Hola! Tengo 20 años, estudio ingeniería de sistemas en la javeriana, soy de bogotá y estoy bastante comprometido con mis metas, detesto pensar que no sé algún tema, y cada cuando hago las cosas, me enfoco en hacerlas bien; me gusta bastante el gimnasio y pasar el tiempo con mis amigos.
 
