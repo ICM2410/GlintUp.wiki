@@ -26,5 +26,6 @@
 ***
 > ## Jose Manuel Rodriguez
 > ![jose](https://github.com/ICM2410/GlintUp/assets/98617444/013f8719-fa6c-4eb5-92ae-e43c5b1d7012)
+
 > Hola! Tengo 20 años, estudio ingeniería de sistemas en la javeriana, soy de bogotá y estoy bastante comprometido con mis metas, detesto pensar que no sé algún tema, y cada cuando hago las cosas, me enfoco en hacerlas bien; me gusta bastante el gimnasio y pasar el tiempo con mis amigos.
 
