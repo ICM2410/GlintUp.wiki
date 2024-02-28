@@ -14,7 +14,7 @@
 > ## Michael Joel Gonzalez
 > ![WhatsApp Image 2024-02-28 at 00 05 26_ad13fa2a](https://github.com/ICM2410/GlintUp/assets/72813420/7a9692e5-e5fb-4e8b-bab1-1db148b657ea)
 
-> Hola! tengo 20 años, me gusta el deporte y montar a caballo. Me apasiona viajar y programar.
+> Hola! tengo 20 años, actualmente estudio ingeniería de sistemas en la universidad Javeriana, me gusta el deporte y jugar videojuegos, y me divierte aprender cosas nuevas y discutir/debatir sobre cualquier tema.
 
 ***
 > ## Luis Alejandro Vera
