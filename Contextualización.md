@@ -21,5 +21,9 @@
 | HU-16 | Como usuario, quiero poder ver en tiempo real la distancia entre mi ubicación y el punto de encuentro en el mapa, para tener una idea clara de cuánto tiempo me llevará llegar. |
 | HU-17 | Como usuario, quiero recibir alertas automáticas si mi cita se retrasa en llegar al punto de encuentro, para poder ajustar la hora de la cita si es necesario o mantener una comunicación fluida. |
 | HU-18 | Como usuario, quiero tener acceso a un historial de puntos de encuentro y citas anteriores dentro de la aplicación, para facilitar la planificación futura y la referencia rápida de lugares que hayan funcionado bien en el pasado. |
+| HU-19 | Como usuario quiero privacidad para proteger mis chats, ya sea por PIN o huella digital. |
+| HU-20 | Como usuario, quiero poder ver la ruta entre mi posición actual y el punto determinado para la cita. |
+| HU-21 | Como usuario quiero poder visualizar la dirección a la cual me estoy dirigiendo en el mapa en tiempo real. |
+
 
 
